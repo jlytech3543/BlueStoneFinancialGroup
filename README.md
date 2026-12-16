@@ -3,8 +3,9 @@
 <!--All the details here in Blue Stone Financial Group is fiction and only use for educational purpose -->
 
 <p>
-Thomas graduated with a bachelor's degree in Computer Science from University of Utah and worked at Microsoft as a software engineer in 1985. 
-Twenty years later, he started his own company call Blue Stone Financial Group locating in Houston, TX. There are 500 full time employees.
+*Note: This is a fictional not in real life.
+
+Blue Stone Financial group is a specialized forensic accounting and financial intelligence firm dedicated to tracing hidden assets, uncovering complex fraud schemes, and restoring financial clarity for businesses, legal counsel, and stakeholders.
 </p>
 
 
@@ -12,3 +13,10 @@ Twenty years later, he started his own company call Blue Stone Financial Group l
 
 
 <h2>Setting up Domain Controller for BSFG (BlueStone Financial Group) </h2>
+
+
+
+
+<img width="1363" height="741" alt="image" src="https://github.com/user-attachments/assets/adcd64cf-118f-4d3a-b9b7-98e738e5cf00" />
+
+
